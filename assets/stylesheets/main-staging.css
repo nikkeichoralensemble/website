@@ -598,7 +598,7 @@ navbar #navtabs#aboutbanner {
 }
 
 navbar #navtabs#auditionsbanner {
-  background: url("../images/Fa_26/Fa_26PhotoshootJoinNiCE.jpg");
+  background: url("../images/fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 
@@ -872,14 +872,14 @@ section[role="banner"]#homebanner {
 section[role="banner"]#aboutbanner {
   height: 50vh;
   /* change this to fit image */
-  background-image: url("../images/spr_26/NiCEChristmasGroupPhoto.jpg");
+  background-image: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
   background-position-y: 20%
 }
 
 section[role="banner"]#auditionsbanner {
   height: 75vh;
   /* change this to fit image */
-  background-image: url("../images/spr_26/niceSP26-22.jpg");
+  background-image: url("../fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 

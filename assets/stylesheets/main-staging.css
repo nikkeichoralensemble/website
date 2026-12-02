@@ -593,12 +593,12 @@ navbar #navtabs#homebanner {
 }
 
 navbar #navtabs#aboutbanner {
-  background: url("../images/spr_26/NiCEChristmasGroupPhoto.jpg");
+  background: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
   background-position-y: 20%
 }
 
 navbar #navtabs#auditionsbanner {
-  background: url("../images/spr_26/niceSP26-22.jpg");
+  background: url("../images/Fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 

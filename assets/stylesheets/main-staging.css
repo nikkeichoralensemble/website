@@ -870,7 +870,7 @@ section[role="banner"]#homebanner {
 }
 
 section[role="banner"]#aboutbanner {
-  height: 50vh;
+  height: 60vh;
   /* change this to fit image */
   background-image: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
   background-position-y: 20%
@@ -879,7 +879,7 @@ section[role="banner"]#aboutbanner {
 section[role="banner"]#auditionsbanner {
   height: 75vh;
   /* change this to fit image */
-  background-image: url("../fa_26/Fa_26PhotoshootJoinNiCE.jpg");
+  background-image: url("../images/fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 

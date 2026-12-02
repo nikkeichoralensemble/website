@@ -1132,7 +1132,7 @@ section[role="banner"]#auditionsbanner {
 .performance-grid-container {
   grid-auto-rows: minmax(10px, auto);
   grid-auto-columns: minmax(10px, auto);
-  width: 100%;
+  width: 55%;
   -webkit-box-align: center;
   align-items: center;
   align-content: space-evenly;

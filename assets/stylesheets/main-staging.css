@@ -594,7 +594,7 @@ navbar #navtabs#homebanner {
 
 navbar #navtabs#aboutbanner {
   background: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
-  background-position-y: 20%
+  background-position-y: 15000%
 }
 
 navbar #navtabs#auditionsbanner {
@@ -870,10 +870,10 @@ section[role="banner"]#homebanner {
 }
 
 section[role="banner"]#aboutbanner {
-  height: 60vh;
+  height: 65vh;
   /* change this to fit image */
   background-image: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
-  background-position-y: 20%
+  background-position-y: 15000%
 }
 
 section[role="banner"]#auditionsbanner {

@@ -593,12 +593,12 @@ navbar #navtabs#homebanner {
 }
 
 navbar #navtabs#aboutbanner {
-  background: url("../images/spr_26/NiCEChristmasGroupPhoto.jpg");
-  background-position-y: 20%
+  background: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
+  background-position-y: 15000%
 }
 
 navbar #navtabs#auditionsbanner {
-  background: url("../images/spr_26/niceSP26-22.jpg");
+  background: url("../images/fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 
@@ -870,21 +870,21 @@ section[role="banner"]#homebanner {
 }
 
 section[role="banner"]#aboutbanner {
-  height: 50vh;
+  height: 65vh;
   /* change this to fit image */
-  background-image: url("../images/spr_26/NiCEChristmasGroupPhoto.jpg");
-  background-position-y: 20%
+  background-image: url("../images/fa_26/Fa_26PhotoshootAboutUs.jpg");
+  background-position-y: 15000%
 }
 
 section[role="banner"]#auditionsbanner {
   height: 75vh;
   /* change this to fit image */
-  background-image: url("../images/spr_26/niceSP26-22.jpg");
+  background-image: url("../images/fa_26/Fa_26PhotoshootJoinNiCE.jpg");
   background-position-y: 17%
 }
 
 /*------------------------------------------
-# Current Members (Spring 2026)
+# Current Members (Fall 2026)
 ------------------------------------------*/
 /* Member Photos */
 .member-grid-container {
@@ -911,7 +911,7 @@ section[role="banner"]#auditionsbanner {
 }
 
 .memberprofile .memberphoto {
-  height: 336px;
+  height: 240px;
   width: 240px;
 }
 
@@ -932,147 +932,171 @@ section[role="banner"]#auditionsbanner {
   transition: all 0.5s;
 } */
 
-#aimi {
-  background: url("../images/spr_26/aimi1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#aimi:hover {
-  background: url("../images/spr_26/aimi2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-
-#akira {
-  background: url("../images/spr_26/akira1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#akira:hover {
-  background: url("../images/spr_26/akira2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#alex {
-  background: url("../images/spr_26/alex1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#alex:hover {
-  background: url("../images/spr_26/alex2.png");
-  background-size: cover;
-  background-position: center;
-}
 
 #aspen {
-  background: url("../images/spr_26/aspen1.png");
+  background: url("../images/fa_26/aspen1.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #aspen:hover {
-  background: url("../images/spr_26/aspen2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#hannah {
-  background: url("../images/spr_26/hannah1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#hannah:hover {
-  background: url("../images/spr_26/hannah2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#jack {
-  background: url("../images/spr_26/jack1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#jack:hover {
-  background: url("../images/spr_26/jack2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#lisa {
-  background: url("../images/spr_26/lisa1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#lisa:hover {
-  background: url("../images/spr_26/lisa2.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#meilin {
-  background: url("../images/spr_26/meilin1.png");
-  background-size: cover;
-  background-position: center;
-}
-
-#meilin:hover {
-  background: url("../images/spr_26/meilin2.png");
+  background: url("../images/fa_26/aspen2.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #nick {
-  background: url("../images/spr_26/nick1.png");
+  background: url("../images/fa_26/nick1.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #nick:hover {
-  background: url("../images/spr_26/nick2.png");
+  background: url("../images/fa_26/nick2.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #owen {
-  background: url("../images/spr_26/owen1.png");
+  background: url("../images/fa_26/owen1.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #owen:hover {
-  background: url("../images/spr_26/owen2.png");
+  background: url("../images/fa_26/owen2.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #yinhang {
-  background: url("../images/spr_26/yinhang1.png");
+  background: url("../images/fa_26/yinhang1.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #yinhang:hover {
-  background: url("../images/spr_26/yinhang2.png");
+  background: url("../images/fa_26/yinhang2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#isabella {
+  background: url("../images/fa_26/isabella1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#isabella:hover {
+  background: url("../images/fa_26/isabella2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jack {
+  background: url("../images/fa_26/jack1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jack:hover {
+  background: url("../images/fa_26/jack2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jerry {
+  background: url("../images/fa_26/jerry1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jerry:hover {
+  background: url("../images/fa_26/jerry2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jihoon {
+  background: url("../images/fa_26/jihoon1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jihoon:hover {
+  background: url("../images/fa_26/jihoon2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jinwoo {
+  background: url("../images/fa_26/jinwoo1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#jinwoo:hover {
+  background: url("../images/fa_26/jinwoo2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#lauren {
+  background: url("../images/fa_26/lauren1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#lauren:hover {
+  background: url("../images/fa_26/lauren2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#lisa {
+  background: url("../images/fa_26/lisa1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#lisa:hover {
+  background: url("../images/fa_26/lisa2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#renee {
+  background: url("../images/fa_26/renee1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#renee:hover {
+  background: url("../images/fa_26/renee2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#scarlett {
+  background: url("../images/fa_26/scarlett1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#scarlett:hover {
+  background: url("../images/fa_26/scarlett2.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #zach {
-  background: url("../images/spr_26/zach1.png");
+  background: url("../images/fa_26/zach1.jpg");
   background-size: cover;
   background-position: center;
 }
 
 #zach:hover {
-  background: url("../images/spr_26/zach2.png");
+  background: url("../images/fa_26/zach2.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -1108,7 +1132,7 @@ section[role="banner"]#auditionsbanner {
 .performance-grid-container {
   grid-auto-rows: minmax(10px, auto);
   grid-auto-columns: minmax(10px, auto);
-  width: 100%;
+  width: 55%;
   -webkit-box-align: center;
   align-items: center;
   align-content: space-evenly;

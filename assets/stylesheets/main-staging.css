@@ -586,9 +586,9 @@ navbar #navtabs#homebanner {
       from(transparent),
       color-stop(80%),
       to(var(--palette--theme))),
-    url("../images/spr_26/NiCESpring2026ShowcaseGroupPhoto.JPG");
+    url("../images/fa_26/Fa_26ShowcaseGroupPhoto.JPG");
   background-image: linear-gradient(transparent, 80%, var(--palette--theme)),
-    url("../images/spr_26/NiCESpring2026ShowcaseGroupPhoto.JPG");
+    url("../images/fa_26/Fa_26ShowcaseGroupPhoto.JPG");
     background-position-y: 10%
 }
 
@@ -863,9 +863,9 @@ section[role="banner"]#homebanner {
       from(transparent),
       color-stop(80%),
       to(var(--palette--theme))),
-    url("../images/spr_26/NiCESpring2026ShowcaseGroupPhoto.JPG");
+    url("../images/fa_26/Fa_26ShowcaseGroupPhoto.JPG");
   background-image: linear-gradient(transparent, 80%, var(--palette--theme)),
-    url("../images/spr_26/NiCESpring2026ShowcaseGroupPhoto.JPG");
+    url("../images/fa_26/Fa_26ShowcaseGroupPhoto.JPG");
     background-position-y: 10%
 }
 
